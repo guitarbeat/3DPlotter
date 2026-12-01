@@ -1,0 +1,6 @@
+{
+  "name": "X2D Craft Studio",
+  "description": "Precision pen plotter and drag-knife vinyl cutter studio for the Bambu Lab X2D. Design multi-layer draw and cut projects, add sticker offset borders, simulate toolpaths, and export safe two-part G-code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
